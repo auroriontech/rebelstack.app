@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "263Q9634ZZ.app.rebelstack.cmux",
+        "paths": [
+          "*"
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "263Q9634ZZ.app.rebelstack.rebel",
+      "NWN3LK2GAQ.app.rebelstack.rebel"
+    ]
+  }
+}
