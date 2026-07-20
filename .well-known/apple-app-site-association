@@ -5,6 +5,31 @@
       {
         "appID": "263Q9634ZZ.app.rebelstack.cmux",
         "paths": [
+          "/cmux",
+          "/cmux/*"
+        ]
+      },
+      {
+        "appID": "263Q9634ZZ.app.rebelstack",
+        "paths": [
+          "NOT /.well-known/*",
+          "NOT /api/*",
+          "*"
+        ]
+      },
+      {
+        "appID": "263Q9634ZZ.app.rebelstack.rebel",
+        "paths": [
+          "NOT /.well-known/*",
+          "NOT /api/*",
+          "*"
+        ]
+      },
+      {
+        "appID": "NWN3LK2GAQ.app.rebelstack.rebel",
+        "paths": [
+          "NOT /.well-known/*",
+          "NOT /api/*",
           "*"
         ]
       }
@@ -12,6 +37,7 @@
   },
   "webcredentials": {
     "apps": [
+      "263Q9634ZZ.app.rebelstack",
       "263Q9634ZZ.app.rebelstack.rebel",
       "NWN3LK2GAQ.app.rebelstack.rebel"
     ]
